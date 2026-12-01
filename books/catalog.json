@@ -1,0 +1,73 @@
+{
+ "v": 1,
+ "note": "Ηχοβιβλία Mayodia. Τα mp3 είναι στο release «books»· τα εξώφυλλα εδώ, στο books/covers.",
+ "groups": [
+  {
+   "title": "Παραμύθια της Μάγιας",
+   "author": "Μαγιοδία",
+   "kids": true,
+   "items": [
+    {
+     "t": "Ένα λεπτό ακόμη",
+     "f": "01_Ena_lepto_akomi.mp3",
+     "d": 290,
+     "img": "covers/maya1.jpg"
+    },
+    {
+     "t": "Το βάζο με τα λάθη",
+     "f": "02_To_vazo_me_ta_lathi.mp3",
+     "d": 166,
+     "img": "covers/maya2.jpg"
+    },
+    {
+     "t": "Ο λαγός με τα τέσσερα αυτιά",
+     "f": "03_O_lagos_me_ta_tessera_aftia.mp3",
+     "d": 342,
+     "img": "covers/maya3.jpg"
+    },
+    {
+     "t": "Οι λούτρινες μπαγκέτες",
+     "f": "04_Oi_loutrines_mpagketes.mp3",
+     "d": 412,
+     "img": "covers/maya4.jpg"
+    },
+    {
+     "t": "Ο μπαμπάς που ήθελε ιστορίες για να κοιμηθεί",
+     "f": "05_O_mpampas_pou_ithele_istories.mp3",
+     "d": 152,
+     "img": "covers/maya5.jpg"
+    },
+    {
+     "t": "Η εξαφάνιση της κίτρινης μπανάνας, ή μήπως όχι;",
+     "f": "06_I_exafanisi_tis_kitrinis_mpananas.mp3",
+     "d": 410,
+     "img": "covers/maya6.jpg"
+    }
+   ]
+  },
+  {
+   "title": "Το Μανιφέστο του Κομμουνιστικού Κόμματος",
+   "author": "Καρλ Μαρξ, Φρίντριχ Ένγκελς",
+   "img": "covers/manifesto.jpg",
+   "items": [
+    {
+     "t": "Το Μανιφέστο του Κομμουνιστικού Κόμματος",
+     "f": "Manifesto.mp3",
+     "d": 4931
+    }
+   ]
+  },
+  {
+   "title": "Μισθωτή εργασία και κεφάλαιο",
+   "author": "Καρλ Μαρξ",
+   "img": "covers/misthoti.jpg",
+   "items": [
+    {
+     "t": "Μισθωτή εργασία και κεφάλαιο (μέρη 1–6, συνεχίζεται)",
+     "f": "Misthoti_1-6.mp3",
+     "d": 2152
+    }
+   ]
+  }
+ ]
+}
